@@ -39,7 +39,7 @@ Each session pairs a clear explanation of the underlying ideas with small, pract
 
 **This is the student-facing course repository. Materials will be published one session at a time, following the class schedule.** The complete set of notebooks will **not** be uploaded in advance.
 
-**Sessions 01–11 are now available in English and Persian.** Later notebooks will appear here only when their sessions are released. The session outline below shows links only for published materials.
+**Sessions 01–12 are now available in English and Persian.** Later notebooks will appear here only when their sessions are released. The session outline below shows links only for published materials.
 
 ### What Makes This Course Different
 
@@ -207,6 +207,8 @@ flowchart LR
 - Visualizing patterns and questioning apparent groups
 
 ### Session 12 — Neural Networks and Deep Learning
+
+**Available notebooks:** [English](session_12_neural_networks.ipynb) · [فارسی (Persian)](persian_notebooks/session_12_neural_networks.ipynb)
 
 > Understand the building blocks behind modern learned representations.
 
@@ -390,7 +392,7 @@ jupyter lab
 3. Open the notebook in JupyterLab or VS Code.
 4. Run the cells in order, make a prediction, and change one assumption to see what happens.
 
-> **Now available:** Session 01 ([English](session_01_ai_agents.ipynb) · [Persian](persian_notebooks/session_01_ai_agents.ipynb)), Session 02 ([English](session_02_graph_search.ipynb) · [Persian](persian_notebooks/session_02_graph_search.ipynb)), Session 03 ([English](session_03_constraints.ipynb) · [Persian](persian_notebooks/session_03_constraints.ipynb)), Session 04 ([English](session_04_adversarial_search.ipynb) · [Persian](persian_notebooks/session_04_adversarial_search.ipynb)), Session 05 ([English](session_05_logic.ipynb) · [Persian](persian_notebooks/session_05_logic.ipynb)), Session 06 ([English](session_06_bayesian_reasoning.ipynb) · [Persian](persian_notebooks/session_06_bayesian_reasoning.ipynb)), Session 07 ([English](session_07_mdps.ipynb) · [Persian](persian_notebooks/session_07_mdps.ipynb)), Session 08 ([English](session_08_q_learning.ipynb) · [Persian](persian_notebooks/session_08_q_learning.ipynb)), Session 09 ([English](session_09_supervised_ml.ipynb) · [Persian](persian_notebooks/session_09_supervised_ml.ipynb)), Session 10 ([English](session_10_model_evaluation.ipynb) · [Persian](persian_notebooks/session_10_model_evaluation.ipynb)), and Session 11 ([English](session_11_unsupervised.ipynb) · [Persian](persian_notebooks/session_11_unsupervised.ipynb)). Future notebook links will be added as each session is released.
+> **Now available:** Session 01 ([English](session_01_ai_agents.ipynb) · [Persian](persian_notebooks/session_01_ai_agents.ipynb)), Session 02 ([English](session_02_graph_search.ipynb) · [Persian](persian_notebooks/session_02_graph_search.ipynb)), Session 03 ([English](session_03_constraints.ipynb) · [Persian](persian_notebooks/session_03_constraints.ipynb)), Session 04 ([English](session_04_adversarial_search.ipynb) · [Persian](persian_notebooks/session_04_adversarial_search.ipynb)), Session 05 ([English](session_05_logic.ipynb) · [Persian](persian_notebooks/session_05_logic.ipynb)), Session 06 ([English](session_06_bayesian_reasoning.ipynb) · [Persian](persian_notebooks/session_06_bayesian_reasoning.ipynb)), Session 07 ([English](session_07_mdps.ipynb) · [Persian](persian_notebooks/session_07_mdps.ipynb)), Session 08 ([English](session_08_q_learning.ipynb) · [Persian](persian_notebooks/session_08_q_learning.ipynb)), Session 09 ([English](session_09_supervised_ml.ipynb) · [Persian](persian_notebooks/session_09_supervised_ml.ipynb)), Session 10 ([English](session_10_model_evaluation.ipynb) · [Persian](persian_notebooks/session_10_model_evaluation.ipynb)), Session 11 ([English](session_11_unsupervised.ipynb) · [Persian](persian_notebooks/session_11_unsupervised.ipynb)), and Session 12 ([English](session_12_neural_networks.ipynb) · [Persian](persian_notebooks/session_12_neural_networks.ipynb)). Future notebook links will be added as each session is released.
 
 ---
 
@@ -414,6 +416,7 @@ The Spring 2026 course used a straightforward, student-friendly layout. This rep
 ├── session_09_supervised_ml.ipynb
 ├── session_10_model_evaluation.ipynb
 ├── session_11_unsupervised.ipynb
+├── session_12_neural_networks.ipynb
 └── persian_notebooks/
     ├── session_01_ai_agents.ipynb
     ├── session_02_graph_search.ipynb
@@ -425,18 +428,19 @@ The Spring 2026 course used a straightforward, student-friendly layout. This rep
     ├── session_08_q_learning.ipynb
     ├── session_09_supervised_ml.ipynb
     ├── session_10_model_evaluation.ipynb
-    └── session_11_unsupervised.ipynb
+    ├── session_11_unsupervised.ipynb
+    └── session_12_neural_networks.ipynb
 ```
 
 **Planned additions as the semester progresses (not yet published):**
 
 ```text
-session_12_neural_networks.ipynb
 session_13_nlp_transformers.ipynb
+session_14_retrieval_agents.ipynb
 ...
 session_16_capstone.ipynb
 persian_notebooks/
-    session_12_neural_networks.ipynb
+    session_13_nlp_transformers.ipynb
     ...
 ```
 
@@ -459,7 +463,7 @@ Only released files will be present. Future filenames above illustrate the forma
 | **09** | Supervised Learning: Regression and Classification | [English](session_09_supervised_ml.ipynb) · [فارسی](persian_notebooks/session_09_supervised_ml.ipynb) |
 | **10** | Model Evaluation, Validation and Data Leakage | [English](session_10_model_evaluation.ipynb) · [فارسی](persian_notebooks/session_10_model_evaluation.ipynb) |
 | **11** | Unsupervised Learning and Dimensionality Reduction | [English](session_11_unsupervised.ipynb) · [فارسی](persian_notebooks/session_11_unsupervised.ipynb) |
-| **12** | Neural Networks and Deep Learning | Coming soon |
+| **12** | Neural Networks and Deep Learning | [English](session_12_neural_networks.ipynb) · [فارسی](persian_notebooks/session_12_neural_networks.ipynb) |
 | **13** | NLP, Attention and Transformers | Coming soon |
 | **14** | Retrieval-Augmented Systems and Tool-Using Agents | Coming soon |
 | **15** | Responsible AI, Robustness and Evaluation | Coming soon |
