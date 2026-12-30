@@ -39,7 +39,7 @@ Each session pairs a clear explanation of the underlying ideas with small, pract
 
 **This is the student-facing course repository. Materials will be published one session at a time, following the class schedule.** The complete set of notebooks will **not** be uploaded in advance.
 
-**Sessions 01–14 are now available in English and Persian.** Later notebooks will appear here only when their sessions are released. The session outline below shows links only for published materials.
+**All 16 sessions are now available in English and Persian.** Every session notebook has been released. The session outline below links directly to the published materials.
 
 ### What Makes This Course Different
 
@@ -238,6 +238,8 @@ flowchart LR
 
 ### Session 15 — Responsible AI, Robustness and Evaluation
 
+**Available notebooks:** [English](session_15_responsible_ai.ipynb) · [فارسی (Persian)](persian_notebooks/session_15_responsible_ai.ipynb)
+
 > Test how an AI system behaves beyond the examples that made it look good.
 
 - Fairness, privacy, and documentation
@@ -245,6 +247,8 @@ flowchart LR
 - Failure analysis, safe use, and human oversight
 
 ### Session 16 — Capstone: Build, Evaluate and Present an AI System
+
+**Available notebooks:** [English](session_16_capstone.ipynb) · [فارسی (Persian)](persian_notebooks/session_16_capstone.ipynb)
 
 > Bring representation, implementation, evaluation, and responsibility into one project.
 
@@ -396,7 +400,7 @@ jupyter lab
 3. Open the notebook in JupyterLab or VS Code.
 4. Run the cells in order, make a prediction, and change one assumption to see what happens.
 
-> **Now available:** Session 01 ([English](session_01_ai_agents.ipynb) · [Persian](persian_notebooks/session_01_ai_agents.ipynb)), Session 02 ([English](session_02_graph_search.ipynb) · [Persian](persian_notebooks/session_02_graph_search.ipynb)), Session 03 ([English](session_03_constraints.ipynb) · [Persian](persian_notebooks/session_03_constraints.ipynb)), Session 04 ([English](session_04_adversarial_search.ipynb) · [Persian](persian_notebooks/session_04_adversarial_search.ipynb)), Session 05 ([English](session_05_logic.ipynb) · [Persian](persian_notebooks/session_05_logic.ipynb)), Session 06 ([English](session_06_bayesian_reasoning.ipynb) · [Persian](persian_notebooks/session_06_bayesian_reasoning.ipynb)), Session 07 ([English](session_07_mdps.ipynb) · [Persian](persian_notebooks/session_07_mdps.ipynb)), Session 08 ([English](session_08_q_learning.ipynb) · [Persian](persian_notebooks/session_08_q_learning.ipynb)), Session 09 ([English](session_09_supervised_ml.ipynb) · [Persian](persian_notebooks/session_09_supervised_ml.ipynb)), Session 10 ([English](session_10_model_evaluation.ipynb) · [Persian](persian_notebooks/session_10_model_evaluation.ipynb)), Session 11 ([English](session_11_unsupervised.ipynb) · [Persian](persian_notebooks/session_11_unsupervised.ipynb)), Session 12 ([English](session_12_neural_networks.ipynb) · [Persian](persian_notebooks/session_12_neural_networks.ipynb)), Session 13 ([English](session_13_nlp_transformers.ipynb) · [Persian](persian_notebooks/session_13_nlp_transformers.ipynb)), and Session 14 ([English](session_14_retrieval_agents.ipynb) · [Persian](persian_notebooks/session_14_retrieval_agents.ipynb)). Future notebook links will be added as each session is released.
+> **Now available:** Session 01 ([English](session_01_ai_agents.ipynb) · [Persian](persian_notebooks/session_01_ai_agents.ipynb)), Session 02 ([English](session_02_graph_search.ipynb) · [Persian](persian_notebooks/session_02_graph_search.ipynb)), Session 03 ([English](session_03_constraints.ipynb) · [Persian](persian_notebooks/session_03_constraints.ipynb)), Session 04 ([English](session_04_adversarial_search.ipynb) · [Persian](persian_notebooks/session_04_adversarial_search.ipynb)), Session 05 ([English](session_05_logic.ipynb) · [Persian](persian_notebooks/session_05_logic.ipynb)), Session 06 ([English](session_06_bayesian_reasoning.ipynb) · [Persian](persian_notebooks/session_06_bayesian_reasoning.ipynb)), Session 07 ([English](session_07_mdps.ipynb) · [Persian](persian_notebooks/session_07_mdps.ipynb)), Session 08 ([English](session_08_q_learning.ipynb) · [Persian](persian_notebooks/session_08_q_learning.ipynb)), Session 09 ([English](session_09_supervised_ml.ipynb) · [Persian](persian_notebooks/session_09_supervised_ml.ipynb)), Session 10 ([English](session_10_model_evaluation.ipynb) · [Persian](persian_notebooks/session_10_model_evaluation.ipynb)), Session 11 ([English](session_11_unsupervised.ipynb) · [Persian](persian_notebooks/session_11_unsupervised.ipynb)), Session 12 ([English](session_12_neural_networks.ipynb) · [Persian](persian_notebooks/session_12_neural_networks.ipynb)), Session 13 ([English](session_13_nlp_transformers.ipynb) · [Persian](persian_notebooks/session_13_nlp_transformers.ipynb)), Session 14 ([English](session_14_retrieval_agents.ipynb) · [Persian](persian_notebooks/session_14_retrieval_agents.ipynb)), Session 15 ([English](session_15_responsible_ai.ipynb) · [Persian](persian_notebooks/session_15_responsible_ai.ipynb)), and Session 16 ([English](session_16_capstone.ipynb) · [Persian](persian_notebooks/session_16_capstone.ipynb)). All course notebooks have been published.
 
 ---
 
@@ -423,6 +427,8 @@ The Spring 2026 course used a straightforward, student-friendly layout. This rep
 ├── session_12_neural_networks.ipynb
 ├── session_13_nlp_transformers.ipynb
 ├── session_14_retrieval_agents.ipynb
+├── session_15_responsible_ai.ipynb
+├── session_16_capstone.ipynb
 └── persian_notebooks/
     ├── session_01_ai_agents.ipynb
     ├── session_02_graph_search.ipynb
@@ -437,20 +443,12 @@ The Spring 2026 course used a straightforward, student-friendly layout. This rep
     ├── session_11_unsupervised.ipynb
     ├── session_12_neural_networks.ipynb
     ├── session_13_nlp_transformers.ipynb
-    └── session_14_retrieval_agents.ipynb
+    ├── session_14_retrieval_agents.ipynb
+    ├── session_15_responsible_ai.ipynb
+    └── session_16_capstone.ipynb
 ```
 
-**Planned additions as the semester progresses (not yet published):**
-
-```text
-session_15_responsible_ai.ipynb
-session_16_capstone.ipynb
-persian_notebooks/
-    session_15_responsible_ai.ipynb
-    session_16_capstone.ipynb
-```
-
-Only released files will be present. Future filenames above illustrate the format; they are **not** links to hidden course materials.
+**Release complete:** All planned session notebooks are now published in both English and Persian. The repository contains student notebooks only; lecture PowerPoints remain excluded.
 
 ---
 
@@ -472,10 +470,10 @@ Only released files will be present. Future filenames above illustrate the forma
 | **12** | Neural Networks and Deep Learning | [English](session_12_neural_networks.ipynb) · [فارسی](persian_notebooks/session_12_neural_networks.ipynb) |
 | **13** | NLP, Attention and Transformers | [English](session_13_nlp_transformers.ipynb) · [فارسی](persian_notebooks/session_13_nlp_transformers.ipynb) |
 | **14** | Retrieval-Augmented Systems and Tool-Using Agents | [English](session_14_retrieval_agents.ipynb) · [فارسی](persian_notebooks/session_14_retrieval_agents.ipynb) |
-| **15** | Responsible AI, Robustness and Evaluation | Coming soon |
-| **16** | Capstone: Build, Evaluate and Present an AI System | Coming soon |
+| **15** | Responsible AI, Robustness and Evaluation | [English](session_15_responsible_ai.ipynb) · [فارسی](persian_notebooks/session_15_responsible_ai.ipynb) |
+| **16** | Capstone: Build, Evaluate and Present an AI System | [English](session_16_capstone.ipynb) · [فارسی](persian_notebooks/session_16_capstone.ipynb) |
 
-The board will be updated as each weekly notebook is published.
+All 16 session notebooks are published in both English and Persian.
 
 ---
 
